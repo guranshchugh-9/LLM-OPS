@@ -1,0 +1,6 @@
+Running in LOCAL mode: .env loaded
+Loaded GROQ_API_KEY from individual env var
+API keys loaded | {'keys': {'GROQ_API_KEY': 'gsk_lM...'}}
+YAML config loaded | {'config_keys': ['embedding_model', 'retriever', 'llm']}
+ChatIngestor initialized | {'session_id': 'session_20251030_032135_7720f5c3', 'temp_dir': 'data/session_20251030_032135_7720f5c3', 'faiss_dir': 'faiss_index/session_20251030_032135_7720f5c3', 'sessionized': True}
+Failed to build retriever | {'error': "Logger._log() got an unexpected keyword argument 'error'"}

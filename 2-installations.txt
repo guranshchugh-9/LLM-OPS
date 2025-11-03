@@ -1,0 +1,112 @@
+RAG PIPELINE
+1. load api key -> make the function to check the api keys, load it in the utils folder
+2. load text -> 
+3. load text splitter -> make the function and then add it to data_ingestion
+4. load embeddings -> make the function of it and store it in utils folder
+5. load vector stores ->
+6. load similarity search -> add it to data_ingestion
+7. make the prompt template -> prompts folder
+8. make the pipeline
+9. invoke the query
+10. query to embeddings
+11. then the ans based upon similarity/mmr search and then passed through groq for the final ans
+12. load, embeddings, split, faiss index, retreiver, ingest and build with logs in document_ops in utils
+
+RAG PIPELINE — annotated map to project code (quick reference)
+
+Goal: a short, self-contained checklist that describes the overall RAG pipeline and points to the exact files/functions to inspect when you (or anyone) return to this repo months later.
+
+High-level steps (what happens) -> where the implementation lives (file : functions / classes) -> quick notes
+
+1) API keys and configuration
+	- Files: `multi_doc_chat/utils/model_loader.py`
+	- Symbols: `ApiKeyManager` (inside model_loader), `ModelLoader` (reads config and selects provider)
+	- Notes: Model/credential loading is lazy. Put keys in env vars (GROQ_API_KEY, GOOGLE_API_KEY) or configure locally. If you intend to call Groq make sure `GROQ_API_KEY` is set and `langchain_groq` is installed.
+
+2) Load / persist uploaded files
+	- Files: `multi_doc_chat/utils/file_io.py`
+	- Symbols: `save_uploaded_files(uploaded_files, target_dir)`
+	- Notes: Saves FastAPI `UploadFile` instances or local file paths into a temporary session dir used for ingestion.
+
+3) Document loading (file parsing, PDF, text, etc.)
+	- Files: `multi_doc_chat/utils/document_ops.py`
+	- Symbols: `load_documents(paths: Iterable[Path])`
+	- Notes: Uses langchain document loaders (PyPDFLoader, TextLoader, etc.). If you see ImportError for `pypdf`, install `pypdf` (required for PDF loaders).
+
+4) Text splitting
+	- Files: `multi_doc_chat/utils/document_ops.py` and also used in `multi_doc_chat/src/document_ingestion/data_ingestion.py`
+	- Symbols: `split_documents(documents, chunk_size=200, chunk_overlap=20)`; `RecursiveCharacterTextSplitter` usage inside that function
+	- Notes: Default chunk_size=200 / overlap=20 to match `notebook/rag.ipynb` behavior.
+
+5) Embeddings (local HF sentence-transformers by default)
+	- Files: `multi_doc_chat/utils/model_loader.py`, `multi_doc_chat/utils/document_ops.py`
+	- Symbols: `ModelLoader.load_embeddings()`, `get_local_embeddings(model_name="sentence-transformers/all-MiniLM-L6-v2", device="cpu")`
+	- Notes: The project prefers `sentence-transformers/all-MiniLM-L6-v2` (same as `notebook/rag.ipynb`). ModelLoader will try `langchain_huggingface` first, then `langchain_community` as fallback. Ensure `sentence-transformers` is installed.
+
+6) FAISS vector store build
+	- Files: `multi_doc_chat/utils/document_ops.py`, `multi_doc_chat/src/document_ingestion/data_ingestion.py` (FaissManager)
+	- Symbols: `build_faiss_index(documents, embeddings) -> FAISS`, `FaissManager` (class in data_ingestion)
+	- Notes: FAISS persistence lives under `faiss_index/` (session subfolders). If using CPU FAISS, install `faiss-cpu`.
+
+7) Retriever / similarity search
+	- Files: `multi_doc_chat/utils/document_ops.py`, `multi_doc_chat/src/document_chat/retrieval.py`
+	- Symbols: `create_retriever(vectorstore, k=4)`, `ConversationalRAG.load_retriever_from_faiss()` and internal retriever wiring
+	- Notes: `k` controls how many nearest neighbors are returned. Retriever output is fed into the LCEL / RAG chain.
+
+8) Conversational RAG chain and LLM
+	- Files: `multi_doc_chat/src/document_chat/retrieval.py`, `multi_doc_chat/utils/model_loader.py`
+	- Symbols: `ConversationalRAG` class (entry point for chat), `ModelLoader.load_llm()`
+	- Notes: The code defaults to using Groq Llama (set in `config.yaml`) when available. `ModelLoader.load_llm()` lazy-imports LLM provider packages (so missing packages won't crash imports). For real Groq calls install `langchain-groq` and set `GROQ_API_KEY`.
+
+9) Ingestion orchestration (high-level convenience flow)
+	- Files: `multi_doc_chat/utils/document_ops.py`, `multi_doc_chat/src/document_ingestion/data_ingestion.py`
+	- Symbols: `ingest_and_build(paths, chunk_size=200, chunk_overlap=20, k=4, device='cpu')`, `ChatIngestor` (class in data_ingestion)
+	- Notes: `ingest_and_build` mirrors the notebook flow: load files -> split -> embed -> build FAISS. `ChatIngestor` provides session-aware ingestion that calls the same building steps and persists session data.
+
+10) Evaluation (notebook mapping)
+	- Files: `notebook/evaluations.ipynb`
+	- Symbols: the evaluator cell instantiates a judging LLM explicitly (now using `ChatGroq` in the notebook)
+	- Notes: If you see errors about "requires a language model" or defaulting to `gpt-4`, edit the evaluator cell to construct an explicit LLM with your provider (we changed it to Groq to avoid default OpenAI calls).
+
+11) Logging wrapper
+	- Files: `multi_doc_chat/logger/custom_logger.py`, `multi_doc_chat/logger/__init__.py`
+	- Symbols: `CustomLogger` and the exported default logger adapter
+	- Notes: The logger accepts structlog-style kwargs and falls back to stdlib logging if `structlog` is missing. Calls like `log.info(..., error=str(e))` are supported by the shim.
+
+Quick developer checklist to reproduce the RAG flow locally
+  - 1) Install minimal packages (recommended):
+		- sentence-transformers
+		- faiss-cpu
+		- langchain (and either `langchain-huggingface` or `langchain-community` depending on your setup)
+		- langchain-groq (if you want Groq LLM access)
+		- pypdf (for PDF loader support)
+		- structlog (optional, logger will work without it)
+		- fastapi (optional; only needed for API endpoints)
+
+  - 2) Set environment variables for real API calls (example):
+		- `GROQ_API_KEY` and optionally `GROQ_MODEL` (default set in `config/config.yaml`)
+		- `GOOGLE_API_KEY` (only needed if you want Google Gemini)
+
+  - 3) To run the sample ingestion & RAG test used in development:
+		- See `test.py` for a small runnable harness that constructs `ChatIngestor` and `ConversationalRAG`.
+		- Typical flow: `ci = ChatIngestor(temp_base="data", faiss_base="faiss_index", use_session_dirs=True)` -> `ci.ingest(uploaded_files_or_paths)` -> `rag = ConversationalRAG(session_id=...)` -> `rag.invoke("your query")`
+
+Notes and troubleshooting
+  - Missing imports when loading PDFs -> install `pypdf`.
+  - Embedding authorization errors -> check `ModelLoader.load_embeddings()` and ensure the embedding model name is set to `sentence-transformers/all-MiniLM-L6-v2` (this repo uses that by default) and `sentence-transformers` is installed.
+  - LLM errors mentioning `gpt-4` as default -> the evaluator attempted to create a default LLM. Edit the evaluator to pass an explicit LLM instance (the notebook uses `ChatGroq`). See `notebook/evaluations.ipynb`.
+  - Want offline tests? You can implement a small dummy LLM class and set an environment toggle (e.g., `LOCAL_LLM=true`) so `ModelLoader.load_llm()` returns a deterministic local LLM for CI or demos.
+
+Where to look next (file-level tour)
+  - `multi_doc_chat/utils/model_loader.py` — how embeddings & LLMs are chosen and instantiated.
+  - `multi_doc_chat/utils/document_ops.py` — load documents, split, create embeddings, build FAISS, convenience `ingest_and_build`.
+  - `multi_doc_chat/src/document_ingestion/data_ingestion.py` — session-aware ingestion, `ChatIngestor`, `FaissManager`.
+  - `multi_doc_chat/src/document_chat/retrieval.py` — `ConversationalRAG` that wires retriever -> chain -> LLM.
+  - `multi_doc_chat/logger/custom_logger.py` — logging wrapper and compatibility shim.
+  - `test.py` — small runnable script that demonstrates the whole flow end-to-end.
+
+If you'd like, I can also:
+  - add an explicit `README_INGESTION.md` summarizing this same content with runnable commands, or
+  - implement a small `LocalDummyLLM` and add a config toggle so `test.py` can run end-to-end without external API keys.
+
+End of document — updated to be a durable, code-linked guide for future you.

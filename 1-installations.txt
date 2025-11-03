@@ -1,0 +1,53 @@
+source .venv/bin/activate to activate the llm-ops kernel
+uv is used proffessionally for python projects
+brew install uv
+uv init .
+uv venv .venv()
+uv add -r requirements.txt
+uv add ipykernel
+
+uv sync -> remove the extra packages in the venv and uv.lock(makes it similar so no dependeny error )
+
+pyproject.toml -> metadata of the file
+uv.lock -> exact xerox of the packages till the lowest level
+
+make project structure in the manner
+1. data folder, templates folder, notebook folder, static(styles.css), test, 
+multi_doc_chat, notebook
+2. make the experiment file in the notebook and then add it to the specific folder
+3. in the multi_doc_chat create folder like config, exception, logger, model, prompts, 
+src, utils
+4. after making the notebook experiment, make the __init__.py file in logger folder in 
+multi_doc_chat
+5. then copy that file in all the other folders in multi doc chat folder except in src
+6. make the custom logger file in the logger folder, write the code in it
+7. now in exception folder make the file custom_exception.py, write code 
+(helps in traceback that error is in this particular line) how? it normalises the error msg
+then  tries to capture traceback , then just store the exception 
+8. In the config file , init.py is not needed so deleted. config.yaml file is made as it 
+stores the llm model that we are using, retreiver that we are using like that
+config file is indented seperation
+9. make the config_loader.py in the utils folder in multi_doc_chat that loads the yaml file in the config
+10. make the model_loader.py file in the utils folder to make the pydantic models in model.py folder to
+check the input and the output structure whther its right or not
+11. now make the folder document chat and document ingestion in the src folder
+12. make the documentingestion.py file in the document ingestion folder
+13. now make the file_io.py in the utils folder. some functions are not defined 
+in the data ingestion file in the documentingestion folder
+14. now make the document_ops file in the document_ingestion folder, write the code
+15. make the retrieval.py file in the document_chat folder in the src
+16. make the promptlibrary.py file in the prompts folder
+17. make the advanced rag by including the traceback concepts using langsmith
+18. for langsmith to work only generate the key and add few things in the env file and done 
+langsmith works then
+19. Now make the file evaulations.ipynb to make the custom evaluations using langsmith and 
+then have a look at it
+20. all of the process is explained in the diagram file in the flow chart format
+21. Go to tracing projects in the langsmith website. you can click on the particular project 
+to have a look at that
+22. In the dataset and experiments tab we can see on which evaluation question that we ran in 
+the project
+23. retreiver is important part of langchain.
+24. types of retriver: based on data store(vector store and wikipedia) and search strategy(similarity search and marginal retriever)
+25. probl with similarity search is that we can get duplicates but if we want maxm perspective(different ans) from the documents then
+we can use MMR - maximum marginal retriever.

@@ -1,0 +1,38 @@
+{"timestamp": "2025-10-29T22:35:05.095914Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-29T22:35:05.096450Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-29T22:35:05.096524Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-29T22:35:05.098336Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251030_040505_ebc36334", "temp_dir": "data/session_20251030_040505_ebc36334", "faiss_dir": "faiss_index/session_20251030_040505_ebc36334", "sessionized": true, "timestamp": "2025-10-29T22:35:05.098820Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "/Users/guranshchugh/Desktop/ML/LLM OPS/data/NIPS-2017-attention-is-all-you-need-Paper.pdf", "saved_as": "data/session_20251030_040505_ebc36334/dde56388.pdf", "timestamp": "2025-10-29T22:35:05.100547Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 11, "timestamp": "2025-10-29T22:35:05.330309Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 210, "chunk_size": 200, "overlap": 20, "timestamp": "2025-10-29T22:35:05.334750Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-29T22:35:05.334915Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+Loading faiss.
+Successfully loaded faiss.
+{"added": 1, "index": "faiss_index/session_20251030_040505_ebc36334", "timestamp": "2025-10-29T22:35:16.497587Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-29T22:35:16.497746Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-29T22:35:16.498983Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-29T22:35:16.499066Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-29T22:35:16.499112Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-29T22:35:16.500974Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "openai/gpt-oss-20b", "timestamp": "2025-10-29T22:35:16.501096Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251030_040505_ebc36334", "timestamp": "2025-10-29T22:35:16.660435Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251030_040505_ebc36334", "timestamp": "2025-10-29T22:35:16.660726Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-29T22:35:16.661300Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-29T22:35:16.661363Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-29T22:35:16.661407Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-29T22:35:16.662815Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-29T22:35:16.662876Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251030_040505_ebc36334", "timestamp": "2025-10-29T22:35:20.648697Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251030_040505_ebc36334", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251030_040505_ebc36334", "timestamp": "2025-10-29T22:35:20.648999Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251030_040505_ebc36334", "user_input": "what are encoders?", "answer_preview": "Encoders are components that transform an input sequence of symbol representations \\((x_1,\\dots,x_n)\\) into a sequence of hidden representations. In t", "timestamp": "2025-10-29T22:35:27.533210Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251030_040505_ebc36334", "user_input": "hello", "answer_preview": "I don't know.", "timestamp": "2025-10-29T22:36:04.988031Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251030_040505_ebc36334", "user_input": "do you know anything about transformers?", "answer_preview": "Yes. Transformers are neural network models that use self\u2011attention mechanisms, typically organized into encoder and decoder stacks. Each encoder laye", "timestamp": "2025-10-29T22:41:07.619392Z", "level": "info", "event": "Chain invoked successfully"}

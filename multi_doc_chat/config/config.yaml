@@ -1,0 +1,27 @@
+## config file is indented seperation
+embedding_model:
+  # Use the local HuggingFace sentence-transformers model (matches notebook)
+  provider: "huggingface"
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  device: "cpu"
+
+retriever:
+  top_k: 10
+  search_type: "mmr"  # Options: "similarity", "mmr", "similarity_score_threshold"
+  # MMR (Maximal Marginal Relevance) parameters for diverse results
+  fetch_k: 20  # Number of documents to fetch before MMR re-ranking (should be > top_k)
+  lambda_mult: 0.5  # Diversity vs relevance (0=max diversity, 1=max relevance)
+
+llm:
+  groq:
+    provider: "groq"
+    # Use the same Groq Llama model used in your notebook RAG demo
+    model_name: "llama-3.1-8b-instant"
+    temperature: 0.5
+    max_output_tokens: 2048
+
+  google:
+    provider: "google"
+    model_name: "gemini-2.0-flash"
+    temperature: 0
+    max_output_tokens: 2048

@@ -1,0 +1,10 @@
+Scalable pipeline
+1. make the logger folder
+2. make the exception folder
+3. make the config file, load it in utils
+3. make the different folder in which the pydantic models are made to check the input and output
+model folder.
+5. in the utils, make the model_loader file and include the api load, embeddings and the loading model
+function in it.
+6. load, embeddings, split, faiss index, retreiver, ingest and build with logs in document_ops in utils
+7. 

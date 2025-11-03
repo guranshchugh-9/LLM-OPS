@@ -1,0 +1,29 @@
+{"timestamp": "2025-10-31T12:44:41.790174Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-31T12:44:41.790695Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-31T12:44:41.790767Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-31T12:44:41.792750Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_181441_1529bba5", "temp_dir": "data/session_20251031_181441_1529bba5", "faiss_dir": "faiss_index/session_20251031_181441_1529bba5", "sessionized": true, "timestamp": "2025-10-31T12:44:41.793241Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "/Users/guranshchugh/Desktop/ML/LLM OPS/data/NIPS-2017-attention-is-all-you-need-Paper.pdf", "saved_as": "data/session_20251031_181441_1529bba5/ed101bc0.pdf", "timestamp": "2025-10-31T12:44:41.794668Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 11, "timestamp": "2025-10-31T12:44:42.089242Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 210, "chunk_size": 200, "overlap": 20, "timestamp": "2025-10-31T12:44:42.093836Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-31T12:44:42.093996Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+Loading faiss.
+Successfully loaded faiss.
+{"added": 1, "index": "faiss_index/session_20251031_181441_1529bba5", "timestamp": "2025-10-31T12:45:00.586490Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-31T12:45:00.586670Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-31T12:45:00.588125Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-31T12:45:00.588222Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-31T12:45:00.588271Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-31T12:45:00.590082Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-31T12:45:00.590188Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_181441_1529bba5", "timestamp": "2025-10-31T12:45:00.762000Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_181441_1529bba5", "timestamp": "2025-10-31T12:45:00.762229Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-31T12:45:00.762863Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-31T12:45:00.762928Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-31T12:45:00.762972Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-31T12:45:00.764462Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-31T12:45:00.764523Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_181441_1529bba5", "timestamp": "2025-10-31T12:45:05.664460Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_181441_1529bba5", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_181441_1529bba5", "timestamp": "2025-10-31T12:45:05.664924Z", "level": "info", "event": "FAISS retriever loaded successfully"}

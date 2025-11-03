@@ -1,0 +1,571 @@
+{"timestamp": "2025-10-30T20:12:52.021152Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:12:52.025824Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:12:52.026542Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:12:52.038020Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014252_57570b30", "temp_dir": "data/session_20251031_014252_57570b30", "faiss_dir": "faiss_index/session_20251031_014252_57570b30", "sessionized": true, "timestamp": "2025-10-30T20:12:52.044398Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014252_57570b30/db77cc33.txt", "timestamp": "2025-10-30T20:12:52.047040Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:12:52.053412Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:12:52.055290Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:12:52.058384Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+Loading faiss.
+Successfully loaded faiss.
+{"added": 1, "index": "faiss_index/session_20251031_014252_57570b30", "timestamp": "2025-10-30T20:13:05.574484Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:13:05.575072Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:13:05.578358Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:05.578724Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:05.579109Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:05.581844Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:13:05.582245Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014252_57570b30", "timestamp": "2025-10-30T20:13:05.762513Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014252_57570b30", "timestamp": "2025-10-30T20:13:05.763155Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:13:05.764508Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:05.764862Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:05.765298Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:05.767482Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:05.767890Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014252_57570b30", "timestamp": "2025-10-30T20:13:09.118144Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014252_57570b30", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014252_57570b30", "timestamp": "2025-10-30T20:13:09.119533Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014252_57570b30", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "I don't know. The provided context does not mention any specific companies or their models dominating top rankings for customer-facing applications of", "timestamp": "2025-10-30T20:13:09.956981Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:13:12.055462Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:12.056858Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:12.057726Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:12.061281Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014312_f8934f4d", "temp_dir": "data/session_20251031_014312_f8934f4d", "faiss_dir": "faiss_index/session_20251031_014312_f8934f4d", "sessionized": true, "timestamp": "2025-10-30T20:13:12.062316Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014312_f8934f4d/d02ddf03.txt", "timestamp": "2025-10-30T20:13:12.063578Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:13:12.064491Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:13:12.065063Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:12.066172Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_014312_f8934f4d", "timestamp": "2025-10-30T20:13:15.257807Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:13:15.258734Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:13:15.260189Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:15.260567Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:15.260942Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:15.263290Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:13:15.263637Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014312_f8934f4d", "timestamp": "2025-10-30T20:13:15.323108Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014312_f8934f4d", "timestamp": "2025-10-30T20:13:15.323772Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:13:15.325366Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:15.325891Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:15.326279Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:15.328482Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:15.328834Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014312_f8934f4d", "timestamp": "2025-10-30T20:13:18.446985Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014312_f8934f4d", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014312_f8934f4d", "timestamp": "2025-10-30T20:13:18.448019Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014312_f8934f4d", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "I don't know. The context does not mention specific companies or their models in relation to customer-facing applications.", "timestamp": "2025-10-30T20:13:18.899798Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:13:18.902027Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:18.902598Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:18.903156Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:18.906339Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014318_eae9352f", "temp_dir": "data/session_20251031_014318_eae9352f", "faiss_dir": "faiss_index/session_20251031_014318_eae9352f", "sessionized": true, "timestamp": "2025-10-30T20:13:18.907765Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014318_eae9352f/f2091c0c.txt", "timestamp": "2025-10-30T20:13:18.909450Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:13:18.910451Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:13:18.911083Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:18.911870Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_014318_eae9352f", "timestamp": "2025-10-30T20:13:22.531099Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:13:22.532090Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:13:22.533592Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:22.533974Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:22.534365Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:22.536601Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:13:22.536920Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014318_eae9352f", "timestamp": "2025-10-30T20:13:22.594459Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014318_eae9352f", "timestamp": "2025-10-30T20:13:22.595020Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:13:22.596386Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:22.596725Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:22.597137Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:22.599427Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:22.600044Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014318_eae9352f", "timestamp": "2025-10-30T20:13:26.418290Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014318_eae9352f", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014318_eae9352f", "timestamp": "2025-10-30T20:13:26.419125Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014318_eae9352f", "user_input": "What percentage of respondents are using RAG in some form?", "answer_preview": "I don't know.", "timestamp": "2025-10-30T20:13:26.812889Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:13:26.935932Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:26.944111Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:26.946718Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:26.961914Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014326_a63d71c3", "temp_dir": "data/session_20251031_014326_a63d71c3", "faiss_dir": "faiss_index/session_20251031_014326_a63d71c3", "sessionized": true, "timestamp": "2025-10-30T20:13:26.966109Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014326_a63d71c3/96d36d3e.txt", "timestamp": "2025-10-30T20:13:26.973292Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:13:27.017113Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:13:27.022402Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:27.027732Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_014326_a63d71c3", "timestamp": "2025-10-30T20:13:31.356548Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:13:31.358404Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:13:31.360101Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:31.360574Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:31.360920Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:31.363967Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:13:31.364417Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014326_a63d71c3", "timestamp": "2025-10-30T20:13:31.430761Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014326_a63d71c3", "timestamp": "2025-10-30T20:13:31.431417Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:13:31.432857Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:13:31.433241Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:13:31.433719Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:13:31.436139Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:13:31.436669Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014326_a63d71c3", "timestamp": "2025-10-30T20:13:34.669106Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014326_a63d71c3", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014326_a63d71c3", "timestamp": "2025-10-30T20:13:34.670071Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014326_a63d71c3", "user_input": "How often are most respondents updating their models?", "answer_preview": "I don't know. The context does not provide information about the frequency of model updates for most respondents.", "timestamp": "2025-10-30T20:13:35.071671Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:15:32.692219Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:32.695046Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:32.696402Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:32.704182Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014532_3104f930", "temp_dir": "data/session_20251031_014532_3104f930", "faiss_dir": "faiss_index/session_20251031_014532_3104f930", "sessionized": true, "timestamp": "2025-10-30T20:15:32.706233Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014532_3104f930/bcd43440.txt", "timestamp": "2025-10-30T20:15:32.708166Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:15:32.709240Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:15:32.709844Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:15:32.710439Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_014532_3104f930", "timestamp": "2025-10-30T20:15:35.981010Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:15:35.982045Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:15:35.983638Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:35.984042Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:35.984386Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:35.986619Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:15:35.987020Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014532_3104f930", "timestamp": "2025-10-30T20:15:36.042679Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014532_3104f930", "timestamp": "2025-10-30T20:15:36.043307Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:15:36.044758Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:36.045190Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:36.045606Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:36.047857Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:15:36.048211Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014532_3104f930", "timestamp": "2025-10-30T20:15:39.375752Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014532_3104f930", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014532_3104f930", "timestamp": "2025-10-30T20:15:39.377618Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014532_3104f930", "user_input": "How often are most respondents updating their models?", "answer_preview": "I don't know. The provided context does not mention the frequency of model updates.", "timestamp": "2025-10-30T20:15:39.774420Z", "level": "info", "event": "Chain invoked successfully"}
+Error running evaluator <DynamicRunEvaluator correctness_evaluator> on run 43bb0027-ba25-4b38-a32d-c327cfd10423: DefaultCredentialsError('Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.')
+Traceback (most recent call last):
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langsmith/evaluation/_runner.py", line 1619, in _run_evaluators
+    evaluator_response = evaluator.evaluate_run(  # type: ignore[call-arg]
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langsmith/evaluation/evaluator.py", line 351, in evaluate_run
+    result = self.func(
+             ^^^^^^^^^^
+  File "/var/folders/40/ns22tb8s2kv6817h3bxtgnyr0000gn/T/ipykernel_17228/3035892195.py", line 59, in correctness_evaluator
+    llm = ChatGoogleGenerativeAI(
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 1189, in __init__
+    super().__init__(**kwargs)
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_core/load/serializable.py", line 130, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 1248, in validate_environment
+    self.client = genaix.build_generative_service(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/_genai_extension.py", line 276, in build_generative_service
+    return v1betaGenerativeServiceClient(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 697, in __init__
+    self._transport = transport_init(
+                      ^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/grpc.py", line 234, in __init__
+    super().__init__(
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/base.py", line 100, in __init__
+    credentials, _ = google.auth.default(
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/auth/_default.py", line 739, in default
+    raise exceptions.DefaultCredentialsError(_CLOUD_SDK_MISSING_CREDENTIALS)
+google.auth.exceptions.DefaultCredentialsError: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+{"timestamp": "2025-10-30T20:15:45.710015Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:45.710512Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:45.710989Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:45.714030Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014545_cd5cd757", "temp_dir": "data/session_20251031_014545_cd5cd757", "faiss_dir": "faiss_index/session_20251031_014545_cd5cd757", "sessionized": true, "timestamp": "2025-10-30T20:15:45.715106Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014545_cd5cd757/093148c4.txt", "timestamp": "2025-10-30T20:15:45.716463Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:15:45.717214Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:15:45.717822Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:15:45.718557Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_014545_cd5cd757", "timestamp": "2025-10-30T20:15:48.978382Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:15:48.979193Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:15:48.980364Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:48.980785Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:48.981129Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:48.983404Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:15:48.983810Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014545_cd5cd757", "timestamp": "2025-10-30T20:15:49.037963Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014545_cd5cd757", "timestamp": "2025-10-30T20:15:49.038530Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:15:49.039646Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:49.040008Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:49.040430Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:49.042861Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:15:49.043320Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014545_cd5cd757", "timestamp": "2025-10-30T20:15:52.743221Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014545_cd5cd757", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014545_cd5cd757", "timestamp": "2025-10-30T20:15:52.748405Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014545_cd5cd757", "user_input": "What percentage of respondents are using RAG in some form?", "answer_preview": "I don't know. There is no information in the provided context regarding the percentage of respondents using RAG.", "timestamp": "2025-10-30T20:15:53.360244Z", "level": "info", "event": "Chain invoked successfully"}
+Error running evaluator <DynamicRunEvaluator correctness_evaluator> on run a08565b0-7ba2-4e97-8dd3-777e4d040290: DefaultCredentialsError('Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.')
+Traceback (most recent call last):
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langsmith/evaluation/_runner.py", line 1619, in _run_evaluators
+    evaluator_response = evaluator.evaluate_run(  # type: ignore[call-arg]
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langsmith/evaluation/evaluator.py", line 351, in evaluate_run
+    result = self.func(
+             ^^^^^^^^^^
+  File "/var/folders/40/ns22tb8s2kv6817h3bxtgnyr0000gn/T/ipykernel_17228/3035892195.py", line 59, in correctness_evaluator
+    llm = ChatGoogleGenerativeAI(
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 1189, in __init__
+    super().__init__(**kwargs)
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_core/load/serializable.py", line 130, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 1248, in validate_environment
+    self.client = genaix.build_generative_service(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/_genai_extension.py", line 276, in build_generative_service
+    return v1betaGenerativeServiceClient(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 697, in __init__
+    self._transport = transport_init(
+                      ^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/grpc.py", line 234, in __init__
+    super().__init__(
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/base.py", line 100, in __init__
+    credentials, _ = google.auth.default(
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/auth/_default.py", line 739, in default
+    raise exceptions.DefaultCredentialsError(_CLOUD_SDK_MISSING_CREDENTIALS)
+google.auth.exceptions.DefaultCredentialsError: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+{"timestamp": "2025-10-30T20:15:56.206267Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:56.206876Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:56.207574Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:56.211061Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_014556_38f4d597", "temp_dir": "data/session_20251031_014556_38f4d597", "faiss_dir": "faiss_index/session_20251031_014556_38f4d597", "sessionized": true, "timestamp": "2025-10-30T20:15:56.212031Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_014556_38f4d597/22970cd1.txt", "timestamp": "2025-10-30T20:15:56.213244Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:15:56.213856Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:15:56.214554Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:15:56.216355Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_014556_38f4d597", "timestamp": "2025-10-30T20:15:59.502263Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:15:59.507234Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:15:59.508696Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:59.509070Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:59.509446Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:59.511796Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:15:59.512178Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_014556_38f4d597", "timestamp": "2025-10-30T20:15:59.574681Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_014556_38f4d597", "timestamp": "2025-10-30T20:15:59.575267Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:15:59.576431Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:15:59.576843Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:15:59.577224Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:15:59.579413Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:15:59.579833Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_014556_38f4d597", "timestamp": "2025-10-30T20:16:03.777217Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_014556_38f4d597", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_014556_38f4d597", "timestamp": "2025-10-30T20:16:03.778446Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_014556_38f4d597", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "I don't know. The provided context does not mention any specific company or model rankings for customer-facing applications.", "timestamp": "2025-10-30T20:16:04.183290Z", "level": "info", "event": "Chain invoked successfully"}
+Error running evaluator <DynamicRunEvaluator correctness_evaluator> on run 99d7d9d8-e7c8-4086-974c-b523f6181cdd: DefaultCredentialsError('Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.')
+Traceback (most recent call last):
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langsmith/evaluation/_runner.py", line 1619, in _run_evaluators
+    evaluator_response = evaluator.evaluate_run(  # type: ignore[call-arg]
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langsmith/evaluation/evaluator.py", line 351, in evaluate_run
+    result = self.func(
+             ^^^^^^^^^^
+  File "/var/folders/40/ns22tb8s2kv6817h3bxtgnyr0000gn/T/ipykernel_17228/3035892195.py", line 59, in correctness_evaluator
+    llm = ChatGoogleGenerativeAI(
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 1189, in __init__
+    super().__init__(**kwargs)
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_core/load/serializable.py", line 130, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py", line 1248, in validate_environment
+    self.client = genaix.build_generative_service(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/langchain_google_genai/_genai_extension.py", line 276, in build_generative_service
+    return v1betaGenerativeServiceClient(**config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 697, in __init__
+    self._transport = transport_init(
+                      ^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/grpc.py", line 234, in __init__
+    super().__init__(
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/transports/base.py", line 100, in __init__
+    credentials, _ = google.auth.default(
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/guranshchugh/Desktop/ML/LLM OPS/.venv/lib/python3.12/site-packages/google/auth/_default.py", line 739, in default
+    raise exceptions.DefaultCredentialsError(_CLOUD_SDK_MISSING_CREDENTIALS)
+google.auth.exceptions.DefaultCredentialsError: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+{"timestamp": "2025-10-30T20:35:49.466272Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:35:49.468179Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:35:49.469053Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:35:49.475205Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020549_24e3c856", "temp_dir": "data/session_20251031_020549_24e3c856", "faiss_dir": "faiss_index/session_20251031_020549_24e3c856", "sessionized": true, "timestamp": "2025-10-30T20:35:49.476653Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020549_24e3c856/f09a833a.txt", "timestamp": "2025-10-30T20:35:49.478382Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:35:49.484102Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:35:49.486553Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:35:49.488221Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020549_24e3c856", "timestamp": "2025-10-30T20:35:54.301895Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:35:54.305685Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:35:54.313719Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:35:54.314290Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:35:54.314762Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:35:54.317843Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:35:54.318286Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020549_24e3c856", "timestamp": "2025-10-30T20:35:54.398676Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020549_24e3c856", "timestamp": "2025-10-30T20:35:54.399999Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:35:54.401968Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:35:54.402398Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:35:54.402886Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:35:54.410609Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:35:54.411256Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020549_24e3c856", "timestamp": "2025-10-30T20:35:58.060863Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020549_24e3c856", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020549_24e3c856", "timestamp": "2025-10-30T20:35:58.069821Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020549_24e3c856", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "I don't know. The context does not provide any information about company models dominating top rankings in customer-facing applications.", "timestamp": "2025-10-30T20:35:58.591217Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:35:58.610344Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:35:58.612546Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:35:58.613228Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:35:58.615797Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020558_2aa6927f", "temp_dir": "data/session_20251031_020558_2aa6927f", "faiss_dir": "faiss_index/session_20251031_020558_2aa6927f", "sessionized": true, "timestamp": "2025-10-30T20:35:58.617307Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020558_2aa6927f/f1b65dc5.txt", "timestamp": "2025-10-30T20:35:58.619278Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:35:58.621406Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:35:58.622893Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:35:58.627199Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020558_2aa6927f", "timestamp": "2025-10-30T20:36:03.538005Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:36:03.539588Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:36:03.541481Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:03.541971Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:03.542475Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:03.548231Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:36:03.548950Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020558_2aa6927f", "timestamp": "2025-10-30T20:36:03.631144Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020558_2aa6927f", "timestamp": "2025-10-30T20:36:03.631890Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:36:03.633319Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:03.633718Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:03.634230Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:03.636739Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:03.637349Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020558_2aa6927f", "timestamp": "2025-10-30T20:36:08.481879Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020558_2aa6927f", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020558_2aa6927f", "timestamp": "2025-10-30T20:36:08.484954Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020558_2aa6927f", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "I don't know. The provided context does not mention specific companies or models that dominate the top rankings for customer-facing applications.", "timestamp": "2025-10-30T20:36:08.923077Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:36:08.924683Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:08.925025Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:08.925417Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:08.928469Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020608_5510d96c", "temp_dir": "data/session_20251031_020608_5510d96c", "faiss_dir": "faiss_index/session_20251031_020608_5510d96c", "sessionized": true, "timestamp": "2025-10-30T20:36:08.929450Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020608_5510d96c/e9489f89.txt", "timestamp": "2025-10-30T20:36:08.931285Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:36:08.931936Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:36:08.932423Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:08.934610Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020608_5510d96c", "timestamp": "2025-10-30T20:36:12.326399Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:36:12.329803Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:36:12.331371Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:12.331777Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:12.332201Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:12.334877Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:36:12.335485Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020608_5510d96c", "timestamp": "2025-10-30T20:36:12.402609Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020608_5510d96c", "timestamp": "2025-10-30T20:36:12.403986Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:36:12.405496Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:12.405894Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:12.406753Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:12.408753Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:12.409065Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020608_5510d96c", "timestamp": "2025-10-30T20:36:17.347497Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020608_5510d96c", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020608_5510d96c", "timestamp": "2025-10-30T20:36:17.349928Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020608_5510d96c", "user_input": "What percentage of respondents are using RAG in some form?", "answer_preview": "I don't know. There is no information provided about respondents or RAG in the context.", "timestamp": "2025-10-30T20:36:18.069699Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:36:18.072550Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:18.073078Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:18.073487Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:18.076141Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020618_e13b6465", "temp_dir": "data/session_20251031_020618_e13b6465", "faiss_dir": "faiss_index/session_20251031_020618_e13b6465", "sessionized": true, "timestamp": "2025-10-30T20:36:18.077618Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020618_e13b6465/969c3fd2.txt", "timestamp": "2025-10-30T20:36:18.079034Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:36:18.079570Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:36:18.080084Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:18.080688Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020618_e13b6465", "timestamp": "2025-10-30T20:36:22.376562Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:36:22.381832Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:36:22.384050Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:22.386070Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:22.386781Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:22.390077Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:36:22.390531Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020618_e13b6465", "timestamp": "2025-10-30T20:36:22.477892Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020618_e13b6465", "timestamp": "2025-10-30T20:36:22.480055Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:36:22.482708Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:22.484019Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:22.484975Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:22.490374Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:22.490934Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020618_e13b6465", "timestamp": "2025-10-30T20:36:26.716902Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020618_e13b6465", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020618_e13b6465", "timestamp": "2025-10-30T20:36:26.726367Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020618_e13b6465", "user_input": "How often are most respondents updating their models?", "answer_preview": "I don't know. The text does not mention the frequency of model updates.", "timestamp": "2025-10-30T20:36:27.161433Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-30T20:36:30.440668Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:30.441742Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:30.442293Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:30.449012Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020630_56d0a19b", "temp_dir": "data/session_20251031_020630_56d0a19b", "faiss_dir": "faiss_index/session_20251031_020630_56d0a19b", "sessionized": true, "timestamp": "2025-10-30T20:36:30.450539Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020630_56d0a19b/6d85b2c8.txt", "timestamp": "2025-10-30T20:36:30.451834Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:36:30.452829Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:36:30.453688Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:30.455299Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020630_56d0a19b", "timestamp": "2025-10-30T20:36:34.663273Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:36:34.665435Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:36:34.667196Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:34.667566Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:34.667927Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:34.670871Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:36:34.671599Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020630_56d0a19b", "timestamp": "2025-10-30T20:36:34.748639Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020630_56d0a19b", "timestamp": "2025-10-30T20:36:34.749300Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:36:34.750692Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:34.751203Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:34.751588Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:34.755098Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:34.755718Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020630_56d0a19b", "timestamp": "2025-10-30T20:36:38.333656Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020630_56d0a19b", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020630_56d0a19b", "timestamp": "2025-10-30T20:36:38.334252Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020630_56d0a19b", "user_input": "How often are most respondents updating their models?", "answer_preview": "I don't know. The context does not provide information on how often most respondents are updating their models.", "timestamp": "2025-10-30T20:36:38.738027Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2025-10-30T20:36:39.337742Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:39.338356Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:39.338928Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:39.341627Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020639_427d4a23", "temp_dir": "data/session_20251031_020639_427d4a23", "faiss_dir": "faiss_index/session_20251031_020639_427d4a23", "sessionized": true, "timestamp": "2025-10-30T20:36:39.343996Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020639_427d4a23/4584b5fe.txt", "timestamp": "2025-10-30T20:36:39.347523Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:36:39.348610Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:36:39.349625Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:39.351500Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"timestamp": "2025-10-30T20:36:47.691161Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:47.692466Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:47.693051Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:47.697019Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020647_a3534370", "temp_dir": "data/session_20251031_020647_a3534370", "faiss_dir": "faiss_index/session_20251031_020647_a3534370", "sessionized": true, "timestamp": "2025-10-30T20:36:47.698373Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020647_a3534370/5ea732cd.txt", "timestamp": "2025-10-30T20:36:47.699946Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:36:47.701416Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:36:47.702991Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:47.704219Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020647_a3534370", "timestamp": "2025-10-30T20:36:51.821844Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:36:51.823007Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:36:51.824786Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:51.825251Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:51.825718Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:51.828264Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:36:51.828669Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020647_a3534370", "timestamp": "2025-10-30T20:36:51.897464Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020647_a3534370", "timestamp": "2025-10-30T20:36:51.898228Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:36:51.899621Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:51.900020Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:51.900512Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:51.903043Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:51.903706Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020647_a3534370", "timestamp": "2025-10-30T20:36:55.324886Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020647_a3534370", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020647_a3534370", "timestamp": "2025-10-30T20:36:55.332315Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020647_a3534370", "user_input": "What percentage of respondents are using RAG in some form?", "answer_preview": "I don't know. The provided context does not mention RAG.", "timestamp": "2025-10-30T20:36:56.016985Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2025-10-30T20:36:56.355998Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:36:56.356890Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:36:56.357628Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:36:56.362232Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020656_dbfd2d36", "temp_dir": "data/session_20251031_020656_dbfd2d36", "faiss_dir": "faiss_index/session_20251031_020656_dbfd2d36", "sessionized": true, "timestamp": "2025-10-30T20:36:56.363546Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020656_dbfd2d36/44fa8f20.txt", "timestamp": "2025-10-30T20:36:56.364890Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:36:56.365785Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:36:56.366633Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:36:56.367147Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020656_dbfd2d36", "timestamp": "2025-10-30T20:37:00.499792Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:37:00.501359Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:37:00.503100Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:37:00.503829Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:37:00.504240Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:37:00.506588Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:37:00.506959Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020656_dbfd2d36", "timestamp": "2025-10-30T20:37:00.571275Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020656_dbfd2d36", "timestamp": "2025-10-30T20:37:00.571957Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:37:00.573534Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:37:00.574021Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:37:00.574570Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:37:00.576958Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:37:00.577424Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020656_dbfd2d36", "timestamp": "2025-10-30T20:37:04.719634Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020656_dbfd2d36", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020656_dbfd2d36", "timestamp": "2025-10-30T20:37:04.721055Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020656_dbfd2d36", "user_input": "How often are most respondents updating their models?", "answer_preview": "I don't know. The context does not provide information on how often most respondents are updating their models.", "timestamp": "2025-10-30T20:37:05.115565Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"timestamp": "2025-10-30T20:37:05.778271Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:37:05.778986Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:37:05.779590Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:37:05.782882Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251031_020705_fc93f128", "temp_dir": "data/session_20251031_020705_fc93f128", "faiss_dir": "faiss_index/session_20251031_020705_fc93f128", "sessionized": true, "timestamp": "2025-10-30T20:37:05.783849Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "agentic_ai.txt", "saved_as": "data/session_20251031_020705_fc93f128/baa823f0.txt", "timestamp": "2025-10-30T20:37:05.785024Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 1, "timestamp": "2025-10-30T20:37:05.785639Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 4, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-30T20:37:05.786103Z", "level": "info", "event": "Documents split"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:37:05.786765Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"added": 1, "index": "faiss_index/session_20251031_020705_fc93f128", "timestamp": "2025-10-30T20:37:09.104053Z", "level": "info", "event": "FAISS index updated"}
+{"k": 5, "fetch_k": 20, "lambda_mult": 0.5, "timestamp": "2025-10-30T20:37:09.105197Z", "level": "info", "event": "Using MMR search"}
+{"timestamp": "2025-10-30T20:37:09.106439Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:37:09.106810Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:37:09.107129Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:37:09.109342Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "groq", "model": "llama-3.1-8b-instant", "timestamp": "2025-10-30T20:37:09.109669Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251031_020705_fc93f128", "timestamp": "2025-10-30T20:37:09.163266Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251031_020705_fc93f128", "timestamp": "2025-10-30T20:37:09.163851Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-30T20:37:09.165112Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-30T20:37:09.165471Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_lM..."}, "timestamp": "2025-10-30T20:37:09.165798Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["embedding_model", "retriever", "llm"], "timestamp": "2025-10-30T20:37:09.168444Z", "level": "info", "event": "YAML config loaded"}
+{"model": "sentence-transformers/all-MiniLM-L6-v2", "device": "cpu", "source": "langchain_community", "timestamp": "2025-10-30T20:37:09.169302Z", "level": "info", "event": "Loading local HuggingFace embedding model"}
+Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+{"session_id": "session_20251031_020705_fc93f128", "timestamp": "2025-10-30T20:37:13.276912Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index/session_20251031_020705_fc93f128", "index_name": "index", "search_type": "mmr", "k": 5, "fetch_k": 20, "lambda_mult": 0.5, "session_id": "session_20251031_020705_fc93f128", "timestamp": "2025-10-30T20:37:13.277869Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"session_id": "session_20251031_020705_fc93f128", "user_input": "For customer-facing applications, which company's models dominate the top rankings?", "answer_preview": "I don't know. The provided context does not mention any specific companies or their models dominating the top rankings for customer-facing application", "timestamp": "2025-10-30T20:37:13.694789Z", "level": "info", "event": "Chain invoked successfully"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

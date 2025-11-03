@@ -1,0 +1,4 @@
+Running in LOCAL mode: .env loaded
+Loaded GROQ_API_KEY from individual env var
+Missing required API keys | {'missing_keys': ['GOOGLE_API_KEY']}
+Failed to initialize ChatIngestor | {'error': 'Error in [<unknown>] at line [-1] | Message: Missing API keys'}
